@@ -1,0 +1,117 @@
+
+:root {
+--primary-color: #02007e;
+--body-color: #f9f9f9;
+--text-color: #636363;
+--text-color-dark: #242738;
+--white-color: #ffffff;
+--light-color: #f8f9fa;
+--font-family: Roboto;
+}
+body {
+margin: 0;
+padding: 0;
+
+overflow-x: hidden;
+}
+
+.shadow-bottom,
+.navbar,
+.container {
+margin-bottom: 0;
+}
+
+.gb-fullbleed {
+width: 100vw;
+margin-left: calc(50% - 50vw);
+margin-right: calc(50% - 50vw);
+}
+
+
+.gb-page-banner {
+background: linear-gradient(to bottom, #E74C3C 50%, transparent 50%);
+max-height: 200px;
+height: 200px;
+overflow: hidden;
+position: relative;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.gb-page-banner img {
+border-radius: 50%;
+border: 5px solid #0d0f38;
+box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+height: 150px !important;
+width: 150px !important;
+max-width: none !important;
+margin: 0 !important;
+display: block !important;
+object-fit: cover;
+}
+.gb-page-banner + div {
+margin-top: -1px;
+}
+
+
+.gb-badge-wrap {
+display: flex;
+justify-content: center;
+width: 100%;
+margin-top: 10px;
+}
+.gb-badge {
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: #FFFFFF;
+border-radius: 8px;
+padding: 5px 10px;
+margin-top: 10px;
+margin-left: 10px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+width: 80px;
+}
+.gb-badge img {
+height: 60px !important;
+width: 60px !important;
+max-width: none !important;
+margin: 0 !important;
+display: block !important;
+border-radius: 4px;
+}
+
+.subtitle-text,
+.download-button {
+text-align: center;
+}
+.download-button {
+display: inline-block;
+width: 180px;
+height: 50px;
+margin-right: 10px;
+background-color: #0073e6;
+color: #ffffff;
+padding: 10px 10px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+line-height: 30px;
+}
+.download-button img {
+width: 20px;
+margin-right: 10px;
+}
+.large-image {
+width: 75%;
+display: block;
+margin: 0 auto;
+border: 2px solid #f0f0f0;
+}
+@media (max-width: 600px) {
+.download-button {
+display: block;
+margin: 0 auto 10px auto;
+}
+}

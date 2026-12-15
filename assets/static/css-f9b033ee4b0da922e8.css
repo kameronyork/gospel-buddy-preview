@@ -1,0 +1,108 @@
+
+
+#conferenceBingoApp .gb-settings-dropdown__body {
+display: grid !important;
+grid-template-columns: minmax(0, 1fr) !important;
+gap: 18px !important;
+align-items: start !important;
+padding: 20px 22px 22px !important;
+box-sizing: border-box !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-settings-grid,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-form-grid,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-form-grid--aligned {
+display: grid !important;
+grid-template-columns: minmax(0, 645px) !important;
+gap: 18px !important;
+align-items: start !important;
+justify-items: stretch !important;
+width: 100% !important;
+max-width: 535px !important;
+margin: 0 !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-field {
+display: flex !important;
+flex-direction: column !important;
+align-items: flex-start !important;
+justify-content: flex-start !important;
+gap: 8px !important;
+width: 100% !important;
+max-width: 535px !important;
+min-width: 0 !important;
+margin: 0 !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-label-with-tip {
+display: inline-flex !important;
+align-items: center !important;
+justify-content: flex-start !important;
+gap: 8px !important;
+width: auto !important;
+margin: 0 !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-field__label {
+display: block !important;
+margin: 0 !important;
+line-height: 1.2 !important;
+text-align: left !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-select {
+display: block !important;
+width: 100% !important;
+max-width: 535px !important;
+margin: 0 !important;
+}
+#conferenceBingoApp .gb-difficulty-note {
+max-width: 535px !important;
+margin: 0 !important;
+color: #64748b !important;
+font-size: 0.84rem !important;
+line-height: 1.5 !important;
+}
+#conferenceBingoApp .gb-difficulty-note strong {
+color: #334155 !important;
+font-weight: 700 !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-checkbox {
+display: inline-flex !important;
+align-items: center !important;
+justify-content: flex-start !important;
+gap: 8px !important;
+width: auto !important;
+max-width: 100% !important;
+margin: 0 !important;
+align-self: flex-start !important;
+white-space: nowrap !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-checkbox input {
+flex: 0 0 auto !important;
+margin: 0 !important;
+}
+#conferenceBingoApp .gb-btn-row--settings {
+display: flex !important;
+justify-content: flex-start !important;
+align-items: center !important;
+width: 100% !important;
+max-width: 535px !important;
+margin: 2px 0 0 !important;
+}
+#conferenceBingoApp .gb-btn-row--settings .gb-btn {
+margin: 0 !important;
+}
+@media (max-width: 560px) {
+#conferenceBingoApp .gb-settings-dropdown__body {
+padding: 16px !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-settings-grid,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-form-grid,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-form-grid--aligned,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-field,
+#conferenceBingoApp .gb-settings-dropdown__body .gb-select,
+#conferenceBingoApp .gb-btn-row--settings {
+grid-template-columns: minmax(0, 1fr) !important;
+width: 100% !important;
+max-width: none !important;
+}
+#conferenceBingoApp .gb-settings-dropdown__body .gb-checkbox {
+white-space: normal !important;
+}
+}

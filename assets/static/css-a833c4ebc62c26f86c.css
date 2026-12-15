@@ -1,0 +1,19 @@
+
+#prophet-info {
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+#prophet-image {
+border: 3px solid #ddd;
+transition: all 0.3s ease;
+}
+#prophet-image:hover {
+border-color: #007bff;
+transform: scale(1.05);
+}
+.chart-container {
+position: relative;
+height: 400px;
+}
+#prophetChart {
+cursor: pointer;
+}

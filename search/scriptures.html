@@ -20,15 +20,7 @@
 <script src="scriptures_files/bootstrap-3.3.5/js/bootstrap.min.js"></script>
 <script src="scriptures_files/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
 <script src="scriptures_files/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
+<link rel="stylesheet" href="../assets/static/css-b0aa618d90acbc7730.css">
 <script src="scriptures_files/navigation-1.1/tabsets.js"></script>
 <link href="scriptures_files/highlightjs-9.12.0/default.css" rel="stylesheet" />
 <script src="scriptures_files/highlightjs-9.12.0/highlight.js"></script>
@@ -73,9 +65,7 @@
 <script src="https://www.mygospelbuddy.com/assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
 <script src="https://www.mygospelbuddy.com/assets/vendor/match-height/jquery.matchHeight-min.js"></script>
 <script src="https://www.mygospelbuddy.com/assets/vendor/highlight/highlight.pack.js"></script>
-<script>
-  hljs.initHighlightingOnLoad();
-</script>
+<script src="../assets/static/js-63e7e70e36f09baca2.js"></script>
 <meta name="description" content="Search scripture text across the LDS standard works with flexible filters, highlighted excerpts, and paginated results.">
 <link rel="canonical" href="https://www.mygospelbuddy.com/search/scriptures" data-external="1">
 <meta property="og:site_name" content="My Gospel Buddy">
@@ -89,25 +79,10 @@
 <meta name="twitter:description" content="Find scripture words and phrases with AND / OR filters and highlighted excerpts.">
 <meta name="twitter:image" content="https://www.mygospelbuddy.com/assets/img/scripture-text-search.png">
 
-<style type="text/css">
-  code{white-space: pre-wrap;}
-  span.smallcaps{font-variant: small-caps;}
-  span.underline{text-decoration: underline;}
-  div.column{display: inline-block; vertical-align: top; width: 50%;}
-  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-  ul.task-list{list-style: none;}
-    </style>
+<link rel="stylesheet" type="text/css" href="../assets/static/css-596c472c23c7791dbf.css">
 
-<style type="text/css">code{white-space: pre;}</style>
-<script type="text/javascript">
-if (window.hljs) {
-  hljs.configure({languages: []});
-  hljs.initHighlightingOnLoad();
-  if (document.readyState && document.readyState === "complete") {
-    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
-  }
-}
-</script>
+<link rel="stylesheet" type="text/css" href="../assets/static/css-5d0ecbe4bfcb889061.css">
+<script type="text/javascript" src="../assets/static/js-d8d52827256016c07f.js"></script>
 
 
 
@@ -117,85 +92,13 @@ if (window.hljs) {
 
 
 
-<style type = "text/css">
-.main-container {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-img {
-  max-width:100%;
-}
-.tabbed-pane {
-  padding-top: 12px;
-}
-.html-widget {
-  margin-bottom: 20px;
-}
-button.code-folding-btn:focus {
-  outline: none;
-}
-summary {
-  display: list-item;
-}
-details > summary > p:only-child {
-  display: inline;
-}
-pre code {
-  padding: 0;
-}
-</style>
+<link rel="stylesheet" type = "text/css" href="../assets/static/css-5d8deba87fd0f0b4f4.css">
 
 
 
 <!-- tabsets -->
 
-<style type="text/css">
-.tabset-dropdown > .nav-tabs {
-  display: inline-table;
-  max-height: 500px;
-  min-height: 44px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-}
-
-.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "\e259";
-  font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "\e258";
-  font-family: 'Glyphicons Halflings';
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs > li.active {
-  display: block;
-}
-
-.tabset-dropdown > .nav-tabs > li > a,
-.tabset-dropdown > .nav-tabs > li > a:focus,
-.tabset-dropdown > .nav-tabs > li > a:hover {
-  border: none;
-  display: inline-block;
-  border-radius: 4px;
-  background-color: transparent;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
-  display: block;
-  float: none;
-}
-
-.tabset-dropdown > .nav-tabs > li {
-  display: none;
-}
-</style>
+<link rel="stylesheet" type="text/css" href="../assets/static/css-c24c8c97501785c004.css">
 
 <!-- code folding -->
 
@@ -278,68 +181,7 @@ pre code {
 <link rel="stylesheet" href="search-common.css">
 <link rel="stylesheet" href="text-search.css">
 
-<style>
-h1.title {
-  display: none;
-}
-
-#scriptureTextSearchApp .gb-scripture-rule {
-  grid-template-columns:
-    minmax(130px, 1fr)
-    minmax(180px, 1.2fr)
-    minmax(150px, 1.5fr)
-    auto;
-}
-
-#scriptureTextSearchApp .gb-scripture-options {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: end;
-  gap: 16px 24px;
-  margin-top: 18px;
-}
-
-#scriptureTextSearchApp .gb-scripture-options .gb-field {
-  flex: 0 0 auto;
-}
-
-#scriptureTextSearchApp #scriptureLogic {
-  width: auto;
-  max-width: 100%;
-}
-
-#scriptureTextSearchApp .gb-sort-wrap {
-  flex-shrink: 0;
-  flex-wrap: wrap;
-  max-width: 100%;
-  gap: 8px 12px;
-}
-
-#scriptureTextSearchApp .gb-sort-wrap label {
-  flex-shrink: 0;
-  white-space: nowrap;
-}
-
-#scriptureTextSearchApp #scripturePageSize {
-  flex: 0 0 90px;
-  width: 90px;
-}
-#scriptureTextSearchApp #scriptureStatus {
-  margin: 0 0 12px;
-}
-
-@media (max-width: 800px) {
-  #scriptureTextSearchApp .gb-scripture-rule {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 480px) {
-  #scriptureTextSearchApp .gb-scripture-rule {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+<link rel="stylesheet" href="../assets/static/css-d98ba7ab8d6c47400b.css">
 
 <div class="gb-search-shell" id="scriptureTextSearchApp">
 
@@ -446,54 +288,7 @@ Loading and caching verse data… This may take a moment.
 
 <script src="text-engine.js"></script>
 
-<script>
-(function () {
-  const engine = window.ScriptureTextEngine;
-
-  const fields = {
-    text: 'Verse text',
-    overall_book: 'Overall book',
-    book: 'Book'
-  };
-
-  const conditions = {
-    contains: 'Contains phrase',
-    notContains: 'Does not contain phrase',
-    starts: 'Begins with',
-    ends: 'Ends with',
-    equals: 'Equals',
-    notEquals: 'Does not equal',
-    allWords: 'Contains all words',
-    anyWords: 'Contains any words',
-    wildcard: 'Matches wildcard words'
-  };
-
-  function limitOptions(existing, allowed) {
-    Object.keys(existing).forEach(function (name) {
-      delete existing[name];
-    });
-
-    Object.assign(existing, allowed);
-  }
-
-  limitOptions(engine.fields, fields);
-  limitOptions(engine.textOps, conditions);
-
-  // Book fields previously defaulted to Equals.
-  // Use Contains phrase now that Equals has been removed.
-  document.getElementById('scriptureFilters')
-    .addEventListener('change', function (event) {
-      const row = event.target.closest('.gb-scripture-rule');
-      if (!row) return;
-
-      const condition = row.querySelector('select[id^="scriptureOp"]');
-
-      if (condition && !condition.value) {
-        condition.value = 'contains';
-      }
-    });
-})();
-</script>
+<script src="../assets/static/js-8d276645536f351b5d.js"></script>
 
 <script src="text-search.js"></script>
 
@@ -529,45 +324,17 @@ Loading and caching verse data… This may take a moment.
 
 </div>
 
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
+<script src="../assets/static/js-8a82a61adbfdb25493.js"></script>
 
 <!-- tabsets -->
 
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-
-$(document).ready(function () {
-  $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open');
-  });
-});
-</script>
+<script src="../assets/static/js-5abe80d232ca6f58c1.js"></script>
 
 <!-- code folding -->
 
 
 <!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
+<script src="../assets/static/js-ee7d1f662fad718023.js"></script>
 
 </body>
 </html>
