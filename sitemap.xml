@@ -45,4 +45,13 @@
       <changefreq>yearly</changefreq>
       <priority>0.5</priority>
    </url>
+   <url>
+      <loc>https://www.mygospelbuddy.com/blog/building-gospel-buddy.html</loc>
+   </url>
+   <url>
+      <loc>https://www.mygospelbuddy.com/blog/prophet-names-over-time.html</loc>
+   </url>
+   <url>
+      <loc>https://www.mygospelbuddy.com/blog/using-conference-text-search.html</loc>
+   </url>
 </urlset>
