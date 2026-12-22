@@ -142,7 +142,7 @@ const explanations = {
 easy: 'Easy words appeared in at least 97% of past sessions.',
 medium: 'Medium words appeared in 65% to less than 97% of past sessions.',
 hard: 'Hard words appeared in fewer than 65% of past sessions.',
-random: 'Random uses every allowed word, regardless of how likely it is to appear in any talk in a given session.'
+random: 'Random uses every allowed word, regardless of its historical session frequency.'
 };
 
 if (elements.difficultyNote) {
