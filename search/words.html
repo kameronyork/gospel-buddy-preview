@@ -108,6 +108,7 @@
 
 <link rel="stylesheet" href="../assets/css/reading-room.css">
 <link rel="stylesheet" href="../assets/css/search-layout.css">
+<link rel="stylesheet" href="../assets/css/search-faq.css">
 </head>
 
 <body class="gb-refresh gb-refresh--tool gb-refresh--search">
@@ -346,26 +347,17 @@ Export talks table
 <script src="words-search.js"></script>
 
 <div class="gb-search-shell">
-  <details class="gb-search-faq">
-    <summary><span>Frequently asked questions</span><span class="gb-search-faq__toggle" aria-hidden="true"></span></summary>
-    <div class="gb-search-faq__answers">
-      <section class="gb-search-faq__answer">
-        <h2>How do I search General Conference talks by keyword or phrase?</h2>
-        <p>Enter a word like <code>faith</code> or a phrase such as <code>&quot;plan of salvation&quot;</code>, then select Search. The chart or table displays matching usage over time; select a point or table value to see the talks behind it.</p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>Can I compare two topics or search alternative words together?</h2>
-        <p>Use parentheses for separate chart series, such as <code>(faith) (charity)</code>. Use <code>||</code> between alternatives in the same series, such as <code>temple || temples</code>. Use Search settings to narrow results by speaker, year range, or conference month.</p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>What do the chart measurements mean?</h2>
-        <p>Per talk counts raw matches. Per 1,000 words scales each talk’s matches to a common length before adding its rate to the selected year or conference. Choose By conference to separate April and October instead of grouping by year. <a href="../blog/study-general-conference-by-topic.html">Learn how to study a conference topic across the years.</a></p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>How can I see and export the matching General Conference talks?</h2>
-        <p>Click a data point on the chart or a value in Table mode to open the matching talks. Export chart data downloads the comparison data as CSV; Export talks table downloads the displayed matching talks as CSV. If you need talks that cite a specific verse rather than talks using a phrase, try <a href="../search/">Scripture Reference Search</a>.</p>
-      </section>
-    </div>
+  <details class="gb-help-panel">
+    <summary class="gb-help-panel__summary">
+      <span>Frequently asked questions</span>
+      <span class="gb-help-panel__indicator" aria-hidden="true"></span>
+    </summary>
+    <dl class="gb-help-panel__rows">
+      <div class="gb-help-panel__row"><dt>How do I search General Conference talks by keyword or phrase?</dt><dd>Enter a word like <code>faith</code> or a phrase such as <code>&quot;plan of salvation&quot;</code>, then select Search. The chart or table displays matching usage over time; select a point or table value to see the talks behind it.</dd></div>
+      <div class="gb-help-panel__row"><dt>Can I compare two topics or search alternative words together?</dt><dd>Use parentheses for separate chart series, such as <code>(faith) (charity)</code>. Use <code>||</code> between alternatives in the same series, such as <code>temple || temples</code>. Use Search settings to narrow results by speaker, year range, or conference month.</dd></div>
+      <div class="gb-help-panel__row"><dt>What do the chart measurements mean?</dt><dd>Per talk counts raw matches. Per 1,000 words scales each talk’s matches to a common length before adding its rate to the selected year or conference. Choose By conference to separate April and October instead of grouping by year. <a href="../blog/study-general-conference-by-topic.html">Learn how to study a conference topic across the years.</a></dd></div>
+      <div class="gb-help-panel__row"><dt>How can I see and export the matching General Conference talks?</dt><dd>Click a data point on the chart or a value in Table mode to open the matching talks. Export chart data downloads the comparison data as CSV; Export talks table downloads the displayed matching talks as CSV. If you need talks that cite a specific verse rather than talks using a phrase, try <a href="../search/">Scripture Reference Search</a>.</dd></div>
+    </dl>
   </details>
 </div>
 

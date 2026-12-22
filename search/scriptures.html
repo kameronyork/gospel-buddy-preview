@@ -107,6 +107,7 @@
 
 <link rel="stylesheet" href="../assets/css/reading-room.css">
 <link rel="stylesheet" href="../assets/css/search-layout.css">
+<link rel="stylesheet" href="../assets/css/search-faq.css">
 </head>
 
 <body class="gb-refresh gb-refresh--tool gb-refresh--search">
@@ -234,20 +235,6 @@ Loading and caching verse data… This may take a moment.
 
 </form>
 
-<details class="gb-scripture-help">
-<summary>Search tips and examples</summary>
-
-<p><strong>Contains phrase</strong> searches the words together; quotation marks are unnecessary. Try <em>loved the world</em>. Use <strong>Contains all words</strong> or <strong>Contains any word</strong> for separate whole words.</p>
-
-<p><strong>Wildcards:</strong> use <code>*</code> for zero or more characters and <code>?</code> for one character within a word. Try <code>lov*</code> or <code>fai?h</code>. Wildcards match entire words; for a word followed by punctuation, use a trailing <code>*</code>. Other conditions treat <code>*</code> and <code>?</code> literally.</p>
-
-<p>For example, combine <strong>Verse text contains phrase: loved the world</strong> AND <strong>Book equals: John</strong>. To search an entire collection, try <strong>Overall book equals: Book of Mormon</strong>.</p>
-
-<p><strong>AND</strong> requires every filter to match. <strong>OR</strong> requires at least one filter to match. To restrict a text search to a particular overall book or book, choose AND.</p>
-
-<p>Results stay in scripture order. Highlights show matching text with nearby context. Overall book or Book filters, and exclusions, show a short verse preview when there is no positive text match.</p>
-</details>
-
 <noscript>Enable JavaScript to search the scriptures.</noscript>
 
 </section>
@@ -296,26 +283,19 @@ Loading and caching verse data… This may take a moment.
 <script src="text-search.js"></script>
 
 <div class="gb-search-shell">
-  <details class="gb-search-faq">
-    <summary><span>Frequently asked questions</span><span class="gb-search-faq__toggle" aria-hidden="true"></span></summary>
-    <div class="gb-search-faq__answers">
-      <section class="gb-search-faq__answer">
-        <h2>How can I find a scripture if I only remember a few words?</h2>
-        <p>Choose Verse text and Contains phrase, then type the words, such as <code>loved the world</code>. Results show matching scripture references and highlighted excerpts so you can find the passage you remember.</p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>Which scriptures can I search?</h2>
-        <p>Search the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price. To narrow the search, add a Standard work or Book filter, choose Equals, and set the value to the work or book you want.</p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>Can I search for different word forms or partial words?</h2>
-        <p>Yes. Select Matches wildcard words: <code>*</code> represents zero or more characters, and <code>?</code> represents exactly one character. For example, <code>lov*</code> can find love and loved; use the wildcard condition rather than Contains phrase.</p>
-      </section>
-      <section class="gb-search-faq__answer">
-        <h2>How do I combine filters or find conference talks about a verse?</h2>
-        <p>Open Search settings and choose AND to require every filter or OR to allow any filter. You can also match case exactly. Once you find the scripture, enter its reference in <a href="../search/">Scripture Reference Search</a> to find conference talks that cite it. <a href="../blog/find-scripture-from-a-phrase.html">Read a worked scripture-finding example.</a></p>
-      </section>
-    </div>
+  <details class="gb-help-panel">
+    <summary class="gb-help-panel__summary">
+      <span>Frequently asked questions</span>
+      <span class="gb-help-panel__indicator" aria-hidden="true"></span>
+    </summary>
+    <dl class="gb-help-panel__rows">
+      <div class="gb-help-panel__row"><dt>How do I find a verse from a few words?</dt><dd>Choose <strong>Verse text</strong> and <strong>Contains phrase</strong>, then enter the words together, such as <code>loved the world</code>. Quotation marks are unnecessary. <strong>Contains all words</strong> requires each word; <strong>Contains any word</strong> matches at least one.</dd></div>
+      <div class="gb-help-panel__row"><dt>Which scriptures can I search?</dt><dd>Search the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price. Add a <strong>Standard work</strong> or <strong>Book</strong> filter, choose <strong>Equals</strong> and enter the work or book you want.</dd></div>
+      <div class="gb-help-panel__row"><dt>Can I search partial words or different word forms?</dt><dd>Choose <strong>Matches wildcard words</strong>. <code>*</code> stands for zero or more characters, and <code>?</code> for one character. Try <code>lov*</code> or <code>fai?h</code>. Wildcards match whole words; use a trailing <code>*</code> to include trailing characters. Other conditions treat these symbols literally.</dd></div>
+      <div class="gb-help-panel__row"><dt>How do I combine filters?</dt><dd>Under Search settings, use <strong>AND</strong> to require every filter or <strong>OR</strong> to allow any filter. For example, combine Verse text contains phrase <code>loved the world</code> AND Book equals John. Use Match case exactly only when capitalization matters.</dd></div>
+      <div class="gb-help-panel__row"><dt>What do the search results show?</dt><dd>Results stay in scripture order. Matching text is highlighted in context; a short verse preview appears for filters with no positive text match. Use the page controls to see more verses.</dd></div>
+      <div class="gb-help-panel__row"><dt>How do I find conference talks that cite a verse?</dt><dd>Once you find a verse, use <a href="../search/">Scripture Reference Search</a> to find talks that cite it. <a href="../blog/find-scripture-from-a-phrase.html">See a step-by-step worked example.</a></dd></div>
+    </dl>
   </details>
 </div>
 
