@@ -45,12 +45,11 @@
   its own unique link-preview image/title/description.
 
   This file also intentionally does NOT contain <!DOCTYPE>, <html>, <head>,
-  or <body> tags — those are provided once by the page itself (pandoc).
+  or <body class="gb-refresh gb-refresh--blog-index"> tags — those are provided once by the page itself (pandoc).
   Including full documents-within-documents here was the cause of the
   invalid/duplicated markup in the old header.html/header2.html files.
 -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <link href="../assets/img/gospel-buddy-icon.png" rel="icon" type="image/png">
 <link rel="stylesheet" type="text/css" href="../assets/static/css-6c515bb94fc8cea117.css">
 
@@ -106,6 +105,7 @@
 
 
 
+<link rel="stylesheet" href="../assets/css/reading-room.css">
 </head>
 
 <body>
@@ -192,104 +192,9 @@
   instead of a blog post (see the Tools menu).
 -->
 <link rel="stylesheet" href="../assets/static/css-2736032700994494b5.css">
-<section class="single section-sm pb-0">
-<div class="container">
-<div class="row justify-content-center">
-<div class="col-lg-10 offset-lg-1" style="margin-top: 40px; margin-bottom:40px;">
-<div class="p-lg-5 p-4 bg-white">
-<div class="content">
-<div class="row">
-<div class="col-md-2">
-<div class="image-container">
-<p><a href="https://www.mygospelbuddy.com/blog/prophet-names-over-time.html">
-<img role="img" aria-label="graph of lds prophet mentions in general conference over time" src="../assets/img/prophet-mentions-pull-graph.png" alt="graph of lds prophet mentions in general conference over time" class="img-fluid">
-</a></p>
-</div>
-</div>
-<div class="col-md-10">
-<a href="https://www.mygospelbuddy.com/blog/prophet-names-over-time.html" class="post-link">
-<div class="post-content">
-<h4>
-Prophet Mentions in General Conference Over Time
-</h4>
-<p>
-How often is each prophet mentioned in General Conference talks over
-time, and how does that change once a new prophet is called?
-</p>
-</div>
-<p></a></p>
-</div>
-</div>
-<div class="row">
-<div class="col-md-2">
-<div class="image-container">
-<p><a href="https://www.mygospelbuddy.com/blog/building-gospel-buddy.html">
-<img role="img" aria-label="general conference center" src="../assets/img/gb-article-icon-large.png" alt="general conference center" class="img-fluid">
-</a></p>
-</div>
-</div>
-<div class="col-md-10">
-<a href="https://www.mygospelbuddy.com/blog/building-gospel-buddy.html" class="post-link">
-<div class="post-content">
-<h4>
-Building the Gospel Buddy Extension
-</h4>
-<p>
-What inspired the Gospel Buddy Chrome extension? How does the Gospel
-Buddy gather the footnote data from General Conference talks? Learn more
-</p>
-</div>
-<p></a></p>
-</div>
-</div>
-<div class="row">
-<div class="col-md-2">
-<div class="image-container">
-<p><a href="https://www.mygospelbuddy.com/blog/using-conference-text-search.html">
-<img role="img" aria-label="a search in the conference text search" src="../assets/img/combined-search.png" alt="a search in the conference text search" class="img-fluid">
-</a></p>
-</div>
-</div>
-<div class="col-md-10">
-<a href="https://www.mygospelbuddy.com/blog/using-conference-text-search.html" class="post-link">
-<div class="post-content">
-<h4>
-Using the Conference Text Search
-</h4>
-<p>
-Search frequency of words and phrases in General Conference talks! Use
-tables and visuals to find specific talks.
-</p>
-</div>
-<p></a></p>
-</div>
-</div>
-<!-- <div class="row">
-    <div class="col-md-2">
-        <div class="image-container">
-            <a href="https://www.mygospelbuddy.com/blog/quotes.html">
-                <img src="https://www.mygospelbuddy.com/assets/img/conference-center.png" alt="general conference center" class="img-fluid">
-            </a>
-        </div>
-    </div>
-    <div class="col-md-10">
-        <a href="https://www.mygospelbuddy.com/blog/quotes.html" class="post-link">
-            <div class="post-content">
-                <h4>What is the Most Quoted Scripture in General Conference?</h4>
-                <p>Is there a definitive most referenced scripture in the Church of Jesus Christ of Latter-Day Saints? What is the most quoted scripture in the 2000s, 2010s, and the 2020s?</p>
-            </div>
-        </a>
-    </div>
-</div> -->
-</div>
-<nav class="pagination mt-3">
-<a class="nav nav-prev" href="https://www.mygospelbuddy.com/"><i class="ti-arrow-left mr-2"></i><span class="d-none d-md-block">Home</span></a>
-</nav>
-</div>
-</div>
-</div>
-</div>
-</section>
+<main class="gb-blog-list"><p class="gb-blog-intro">Study guides, research and the stories behind My Gospel Buddy.</p><article class="gb-blog-item"><a href="prophet-names-over-time.html" class="gb-blog-thumb" tabindex="-1" aria-hidden="true"><img src="../assets/img/prophet-mentions-pull-graph.png" alt="" loading="lazy"></a><div><h2><a href="prophet-names-over-time.html">Prophet Mentions in General Conference Over Time</a></h2><p>How often are prophets mentioned, and what changes when a new prophet is called?</p></div></article>
+<article class="gb-blog-item"><a href="building-gospel-buddy.html" class="gb-blog-thumb" tabindex="-1" aria-hidden="true"><img src="../assets/img/gb-article-icon-large.png" alt="" loading="lazy"></a><div><h2><a href="building-gospel-buddy.html">Building the Gospel Buddy Extension</a></h2><p>What inspired the extension, and how does it gather General Conference footnotes?</p></div></article>
+<article class="gb-blog-item"><a href="using-conference-text-search.html" class="gb-blog-thumb" tabindex="-1" aria-hidden="true"><img src="../assets/img/combined-search.png" alt="" loading="lazy"></a><div><h2><a href="using-conference-text-search.html">Using the Conference Text Search</a></h2><p>Learn to use the three search tools, compare results and find specific talks.</p></div></article></main>
 
 <!--
   _includes/footer.html

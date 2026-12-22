@@ -45,12 +45,11 @@
   its own unique link-preview image/title/description.
 
   This file also intentionally does NOT contain <!DOCTYPE>, <html>, <head>,
-  or <body> tags — those are provided once by the page itself (pandoc).
+  or <body class="gb-refresh gb-refresh--tool"> tags — those are provided once by the page itself (pandoc).
   Including full documents-within-documents here was the cause of the
   invalid/duplicated markup in the old header.html/header2.html files.
 -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <link href="../assets/img/gospel-buddy-icon.png" rel="icon" type="image/png">
 <link rel="stylesheet" type="text/css" href="../assets/static/css-6c515bb94fc8cea117.css">
 
@@ -108,6 +107,7 @@
 
 
 
+<link rel="stylesheet" href="../assets/css/reading-room.css">
 </head>
 
 <body>
@@ -196,7 +196,7 @@
 <section class="gb-search-card gb-search-card--settings-top">
 <details class="gb-settings-dropdown">
 <summary class="gb-settings-dropdown__summary">
-<span class="gb-settings-dropdown__title">Bingo settings</span> <span class="gb-settings-dropdown__meta"> </span>
+<span class="gb-settings-dropdown__title">Bingo settings</span> <span class="gb-settings-dropdown__meta"> </span> <span class="gb-settings-action" aria-hidden="true"></span>
 </summary>
 <div class="gb-settings-dropdown__body">
 <div class="gb-form-grid gb-form-grid--aligned gb-settings-grid">
@@ -211,8 +211,7 @@
 <option value="hard">Hard</option>
 <option value="random">Random</option> </select>
 <p class="gb-difficulty-note" id="bingoDifficultyNote">
-Easy words have a 97% or higher likelihood of appearing in any talk in a
-given session.
+Easy words appeared in at least 97% of past sessions.
 </p>
 </div>
 <div class="gb-field">
@@ -292,7 +291,8 @@ Loading precomputed bingo word pools…
 
 <div class="gb-search-shell">
 <section class="gb-search-card" aria-labelledby="bingo-difficulty-explained">
-  <h2 class="gb-search-card__title" id="bingo-difficulty-explained">How data-driven bingo difficulty works</h2>
+  <h2 class="gb-search-card__title" id="bingo-difficulty-explained">Frequently asked questions</h2>
+<details class="gb-faq"><summary>How does data-driven Bingo difficulty work?</summary>
   <p>Each word is scored by the percentage of past General Conference sessions in which it appeared at least once. The difficulty you pick changes the pool of words, not the size of the card.</p>
   <ul>
     <li><strong>Easy:</strong> Words heard in at least 97% of past sessions.</li>
@@ -301,13 +301,14 @@ Loading precomputed bingo word pools…
     <li><strong>Random:</strong> Any word in the list, regardless of how often it was heard.</li>
   </ul>
   <p>These are historical frequencies, not a promise that a word will come up in the next session.</p>
-  <h2 class="gb-search-card__title">How to print and play</h2>
+  </details>
+<details class="gb-faq"><summary>How do I print General Conference Bingo cards?</summary>
   <ol>
     <li>Choose a difficulty in <strong>Bingo settings</strong>. Try Easy for younger listeners.</li>
     <li>Click <strong>Generate new card</strong> to apply your settings to the preview.</li>
     <li>Select the number of pages and click <strong>Print Bingo Sheets</strong> to download a PDF with one card per page.</li>
-    <li>Mark a square when you hear its word during a talk. Get five in a row across, down, or diagonally. You can also tap squares on the preview to play without printing.</li>
-  </ol>
+    </ol></details>
+<details class="gb-faq"><summary>How do I play on paper or on my phone?</summary><p>Mark a square when you hear its word during a talk. Get five in a row across, down, or diagonally. You can also tap squares on the preview to play without printing.</p></details>
 </section>
 </div>
 

@@ -45,12 +45,11 @@
   its own unique link-preview image/title/description.
 
   This file also intentionally does NOT contain <!DOCTYPE>, <html>, <head>,
-  or <body> tags — those are provided once by the page itself (pandoc).
+  or <body class="gb-refresh gb-refresh--tool"> tags — those are provided once by the page itself (pandoc).
   Including full documents-within-documents here was the cause of the
   invalid/duplicated markup in the old header.html/header2.html files.
 -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <link href="../assets/img/gospel-buddy-icon.png" rel="icon" type="image/png">
 <link rel="stylesheet" type="text/css" href="../assets/static/css-6c515bb94fc8cea117.css">
 
@@ -106,6 +105,7 @@
 
 
 
+<link rel="stylesheet" href="../assets/css/reading-room.css">
 </head>
 
 <body>
@@ -183,19 +183,11 @@
 <link rel="stylesheet" type="text/css" href="../assets/static/css-27acd2069ff04076fb.css">
 <script src="../assets/static/chart-4.5.1.js"></script>
 <div id="conferenceTextSearchApp" class="gb-search-shell">
-<nav class="gb-search-nav" aria-label="Search tools">
-<a class="gb-search-nav__link" href="https://www.mygospelbuddy.com/search/">Reference
-Search</a>
-<a class="gb-search-nav__link" href="https://www.mygospelbuddy.com/search/scriptures">Scripture Text Search</a>
-<a class="gb-search-nav__link gb-search-nav__link--active" href="https://www.mygospelbuddy.com/search/words">Conference
-Text Search</a>
-<a class="gb-search-nav__link" href="https://www.mygospelbuddy.com/blog/using-conference-text-search.html">Search
-Guide</a>
-</nav>
+<nav class="gb-tool-help" aria-label="Search help"><a href="https://www.mygospelbuddy.com/blog/using-conference-text-search.html">Search Guide <span aria-hidden="true">↗</span></a><span>Change search type from the Tools menu.</span></nav>
 <section class="gb-search-card gb-search-card--settings-top">
 <details class="gb-settings-dropdown">
 <summary class="gb-settings-dropdown__summary">
-<span class="gb-settings-dropdown__title">Search settings</span> <span class="gb-settings-dropdown__meta"> </span>
+<span class="gb-settings-dropdown__title">Search settings</span> <span class="gb-settings-dropdown__meta"> </span> <span class="gb-settings-action" aria-hidden="true"></span>
 </summary>
 <div class="gb-settings-dropdown__body">
 <div class="gb-settings-top-row">

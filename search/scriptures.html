@@ -45,12 +45,11 @@
   its own unique link-preview image/title/description.
 
   This file also intentionally does NOT contain <!DOCTYPE>, <html>, <head>,
-  or <body> tags — those are provided once by the page itself (pandoc).
+  or <body class="gb-refresh gb-refresh--tool"> tags — those are provided once by the page itself (pandoc).
   Including full documents-within-documents here was the cause of the
   invalid/duplicated markup in the old header.html/header2.html files.
 -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <link rel="icon" href="https://www.mygospelbuddy.com/assets/img/gospel-buddy-icon.png" type="image/png">
 <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap" rel="stylesheet">
 
@@ -105,6 +104,7 @@
 
 
 
+<link rel="stylesheet" href="../assets/css/reading-room.css">
 </head>
 
 <body>
@@ -185,11 +185,7 @@
 
 <div class="gb-search-shell" id="scriptureTextSearchApp">
 
-<nav class="gb-search-nav" aria-label="Search tools">
-<a class="gb-search-nav__link" href="https://www.mygospelbuddy.com/search/">Scripture Reference Search</a>
-<a class="gb-search-nav__link gb-search-nav__link--active" aria-current="page" href="https://www.mygospelbuddy.com/search/scriptures">Scripture Text Search</a>
-<a class="gb-search-nav__link" href="https://www.mygospelbuddy.com/search/words">Conference Text Search</a>
-</nav>
+<nav class="gb-tool-help" aria-label="Search help"><a href="https://www.mygospelbuddy.com/blog/using-conference-text-search.html">Search Guide <span aria-hidden="true">↗</span></a><span>Change search type from the Tools menu.</span></nav>
 
 <p class="gb-search-card__subtitle">Find a verse by a word or phrase across the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price. Try <em>loved the world</em> to find John 3:16. Add a book filter to narrow your results, or use wildcards when you only remember part of a word. If you already know the verse, <a href="https://www.mygospelbuddy.com/search/">find General Conference talks that cite it</a>.</p>
 
@@ -210,7 +206,7 @@ Loading and caching verse data… This may take a moment.
 <button type="button" class="gb-btn gb-btn--secondary" id="scriptureAdd">Add filter</button>
 </div>
 
-<div class="gb-scripture-options">
+<details class="gb-scripture-settings"><summary>Search settings <span>Filter logic and match case</span></summary><div class="gb-scripture-options">
 <div class="gb-field">
 <label class="gb-field__label" for="scriptureLogic">Combine filters</label>
 <select class="gb-select" id="scriptureLogic">
@@ -223,7 +219,7 @@ Loading and caching verse data… This may take a moment.
 <input type="checkbox" id="scriptureCase">
 <span>Match case exactly</span>
 </label>
-</div>
+</div></details>
 
 <div class="gb-btn-row">
 <button type="submit" class="gb-btn gb-btn--primary" id="scriptureSearch" disabled>Search</button>

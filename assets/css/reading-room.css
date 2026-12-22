@@ -1,0 +1,93 @@
+/* My Gospel Buddy — core reading and study design. Header and logo banner intentionally unchanged. */
+.gb-refresh { color:#242738; font-size:16px; line-height:1.55; }
+.gb-refresh .main-container { max-width:1040px; }
+.gb-refresh #header h1.title { display:block; text-align:left; font-size:clamp(26px,3.8vw,37px); line-height:1.2; letter-spacing:-.025em; font-weight:700; color:#242738; margin:18px 0 14px; }
+.gb-refresh--home #header h1.title { text-align:center; }
+.gb-refresh .gb-search-shell { --gb-accent:#b4342c; --gb-accent-dark:#95291f; --gb-border:#d7d8d6; --gb-panel:#f8f8f6; --gb-text:#242738; --gb-muted:#515463; --gb-shadow:none; --gb-radius-lg:8px; --gb-radius-md:6px; --gb-radius-sm:4px; font-size:16px; line-height:1.5; }
+.gb-refresh .gb-tool-help { display:flex; align-items:baseline; justify-content:space-between; gap:8px 20px; flex-wrap:wrap; margin:0 0 18px; padding:0 0 12px; border-bottom:1px solid #d7d8d6; color:#515463; font-size:14px; }
+.gb-refresh .gb-tool-help a { color:#95291f; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.gb-refresh .gb-search-shell > .gb-search-card__subtitle { font-size:16px; margin:0 0 20px; max-width:78ch; }
+.gb-refresh .gb-search-shell .gb-search-card__title { font-size:21px; line-height:1.3; font-weight:700; }
+.gb-refresh .gb-search-shell .gb-search-card__subtitle { font-size:15px; line-height:1.55; }
+.gb-refresh .gb-search-shell .gb-search-card, .gb-refresh .gb-search-shell .gb-chart-card, .gb-refresh .gb-search-shell .gb-results { border:1px solid #d7d8d6; border-radius:8px; box-shadow:none; }
+.gb-refresh .gb-search-shell .gb-search-card:not(.gb-search-card--settings-top), .gb-refresh .gb-chart-card { padding:24px; }
+.gb-refresh .gb-search-shell .gb-search-card--settings-top { padding:0; overflow:visible; background:#fff; border-color:#b7b8bc; }
+.gb-refresh .gb-settings-dropdown { border-radius:8px; }
+.gb-refresh .gb-settings-dropdown__summary { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:12px; background:#f3f3f1; border-radius:8px; padding:16px 18px; }
+.gb-refresh .gb-settings-dropdown[open] .gb-settings-dropdown__summary { border-radius:8px 8px 0 0; }
+.gb-refresh .gb-settings-dropdown__summary:hover { background:#eeece9; }
+.gb-refresh .gb-settings-dropdown__title { font-size:17px; }
+.gb-refresh .gb-settings-dropdown__meta { font-size:13px; padding:0; overflow-wrap:anywhere; }
+.gb-refresh .gb-settings-dropdown__meta::after { display:none; }
+.gb-refresh .gb-settings-action { border:1px solid #b4342c; color:#95291f; border-radius:5px; font-size:14px; font-weight:700; text-align:center; padding:8px 12px; white-space:nowrap; }
+.gb-refresh .gb-settings-action::before { content:"Edit settings  +"; }
+.gb-refresh .gb-settings-dropdown[open] .gb-settings-action::before { content:"Close settings  −"; }
+.gb-refresh .gb-settings-dropdown__body { padding:18px; }
+.gb-refresh .gb-settings-columns { display:grid; grid-template-columns:1.15fr 1fr; gap:16px; }
+.gb-refresh .gb-settings-group, .gb-refresh .gb-settings-card-mini { border:1px solid #e1e0de; background:#fafaf8; border-radius:5px; padding:16px; min-width:0; }
+.gb-refresh .gb-settings-group h3, .gb-refresh .gb-settings-card-mini__title { font-size:17px; color:#242738; margin:0 0 12px; font-weight:700; }
+.gb-refresh .gb-settings-group .gb-field { min-width:0; }
+.gb-refresh .gb-settings-group .gb-field:has(#referenceSpeaker), .gb-refresh .gb-settings-group .gb-field:has(#referenceMinQuotePercent) { grid-column:1/-1; }
+.gb-refresh .gb-settings-group .gb-field__label br { display:none; }
+.gb-refresh .gb-settings-group .gb-field__label:empty { display:none; }
+.gb-refresh .gb-search-shell .gb-field p, .gb-refresh .gb-setting-pill-row p, .gb-refresh .gb-pill-choice-group p, .gb-refresh .gb-settings-inline-pills p { margin:0; }
+.gb-refresh .gb-search-shell .gb-field__label, .gb-refresh .gb-setting-pill-row__label { font-size:14px; font-weight:700; color:#242738; }
+.gb-refresh .gb-search-shell .gb-input, .gb-refresh .gb-search-shell .gb-select, .gb-refresh .gb-search-shell .gb-textarea { border-radius:5px; background:#fff; font-size:16px; border-color:#b8bbc0; min-height:44px; }
+.gb-refresh .gb-search-shell .gb-btn, .gb-refresh .gb-search-shell .gb-mode-switch__button { border-radius:5px; box-shadow:none; font-size:15px; font-weight:600; min-height:44px; transform:none; }
+.gb-refresh .gb-search-shell .gb-btn:hover { filter:brightness(.96); }
+.gb-refresh .gb-search-shell .gb-checkbox, .gb-refresh .gb-search-shell .gb-checkbox-pill, .gb-refresh .gb-search-shell .gb-pill-choice span { border-radius:4px; background:transparent; font-size:15px; box-shadow:none; }
+.gb-refresh .gb-pill-choice input:focus-visible + span, .gb-refresh summary:focus-visible, .gb-refresh .gb-tool-help a:focus-visible { outline:3px solid #242738; outline-offset:3px; }
+.gb-refresh .gb-pill-choice input:checked + span { border-color:#b4342c; background:#fff3ed; }
+.gb-refresh .gb-search-shell .gb-btn--primary { background:#b4342c; border-color:#b4342c; }
+.gb-refresh .gb-search-shell .gb-btn--secondary, .gb-refresh .gb-search-shell .gb-btn--ghost { background:white; border-color:#b8bbc0; }
+.gb-refresh .gb-search-shell .gb-info-chip { box-shadow:none; }
+.gb-refresh .gb-search-shell .gb-table tbody td, .gb-refresh #scriptureTextSearchApp .gb-table tbody th { font-size:15px; }
+.gb-refresh .gb-search-nav { border-bottom:1px solid #d7d8d6; justify-content:flex-start; gap:8px 18px; }
+.gb-refresh .gb-search-nav__link { background:transparent; border:none; box-shadow:none; padding:5px 0; min-height:34px; color:#95291f; text-decoration:underline; }
+.gb-refresh .gb-search-nav__link--active { color:#242738; text-decoration:none; }
+.gb-refresh .gb-search-nav__link:hover { box-shadow:none; transform:none; }
+.gb-refresh .gb-scripture-settings { border:1px solid #b8bbc0; border-radius:5px; margin:16px 0; }
+.gb-refresh .gb-scripture-settings summary { cursor:pointer; padding:14px; font-size:16px; font-weight:700; background:#f3f3f1; }
+.gb-refresh .gb-scripture-settings summary span { color:#515463; font-size:13px; font-weight:400; margin-left:8px; }
+.gb-refresh #scriptureTextSearchApp .gb-scripture-settings .gb-scripture-options { padding:0 14px 14px; }
+.gb-refresh .gb-faq { border-top:1px solid #d7d8d6; padding:0 4px; }
+.gb-refresh .gb-faq:first-of-type { margin-top:16px; }
+.gb-refresh .gb-faq summary { padding:14px 0; cursor:pointer; font-weight:700; font-size:16px; }
+.gb-refresh .gb-faq[open] summary { color:#95291f; }
+.gb-refresh .gb-faq p,.gb-refresh .gb-faq ul,.gb-refresh .gb-faq ol { margin-bottom:16px; font-size:16px; line-height:1.6; }
+.gb-refresh .gb-home-content { padding:0 0 32px; }
+.gb-refresh .gb-home-tagline { text-align:center; font-size:18px; color:#515463; margin:0 0 28px; }
+.gb-refresh .gb-home-content h2 { font-size:24px; margin:30px 0 12px; color:#242738; letter-spacing:-.015em; }
+.gb-refresh .gb-directory { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #d7d8d6; gap:0 24px; }
+.gb-refresh .gb-directory-link { display:grid; grid-template-columns:64px minmax(0,1fr) auto; align-items:center; gap:14px; border-bottom:1px solid #d7d8d6; color:#242738; padding:18px 0; text-decoration:none; }
+.gb-refresh .gb-directory-link:hover h3 { color:#95291f; text-decoration:underline; }
+.gb-refresh .gb-directory-link img { width:64px; height:64px; object-fit:contain; }
+.gb-refresh .gb-directory-link h3 { font-size:19px; line-height:1.25; margin:0 0 5px; }
+.gb-refresh .gb-directory-link p { color:#515463; font-size:15px; line-height:1.55; margin:0; }
+.gb-refresh .gb-directory-link span { color:#95291f; font-size:21px; }
+.gb-refresh .gb-home-guide { margin:16px 0 30px; font-size:15px; }
+.gb-refresh .gb-blog-intro { font-size:17px; color:#515463; margin:0 0 20px; }
+.gb-refresh .gb-blog-item { display:grid; grid-template-columns:148px minmax(0,1fr); align-items:center; gap:22px; padding:22px 0; border-top:1px solid #d7d8d6; }
+.gb-refresh .gb-blog-thumb img { width:148px; height:100px; object-fit:contain; display:block; }
+.gb-refresh .gb-blog-item h2 { margin:0 0 8px; font-size:22px; line-height:1.3; }
+.gb-refresh .gb-blog-item p { margin:0; color:#515463; font-size:16px; line-height:1.55; }
+.gb-refresh--editorial .main-container { max-width:900px; }
+.gb-refresh--editorial .main-container > p, .gb-refresh--editorial .main-container > .section p, .gb-refresh--editorial .main-container > .subtitle-text p { font-size:17px; line-height:1.7; color:#343743; }
+.gb-refresh--editorial .main-container > .section h4 { font-size:22px; line-height:1.35; margin:26px 0 10px; }
+.gb-refresh--editorial .large-image { width:min(100%,760px); }
+.gb-refresh .gb-contact { max-width:70ch; }
+.gb-refresh .gb-contact p { font-size:17px; }
+@media(max-width:700px) {
+ .gb-refresh .main-container { padding-left:16px; padding-right:16px; }
+ .gb-refresh #header h1.title { margin-top:10px; }
+ .gb-refresh .gb-search-shell .gb-search-card:not(.gb-search-card--settings-top), .gb-refresh .gb-chart-card { padding:16px; }
+ .gb-refresh .gb-settings-columns,.gb-refresh .gb-directory { grid-template-columns:1fr; }
+ .gb-refresh .gb-settings-dropdown__summary { grid-template-columns:minmax(0,1fr) auto; gap:8px; padding:12px; }
+ .gb-refresh .gb-settings-dropdown__meta { grid-column:1/-1; grid-row:2; }
+ .gb-refresh .gb-settings-action { grid-column:2; grid-row:1; }
+ .gb-refresh .gb-settings-dropdown__body { padding:14px; }
+ .gb-refresh .gb-blog-item { grid-template-columns:92px minmax(0,1fr); gap:14px; padding:18px 0; }
+ .gb-refresh .gb-blog-thumb img { width:92px; height:78px; }
+ .gb-refresh .gb-blog-item h2 { font-size:19px; }
+}
+@media print { .gb-refresh .gb-faq,.gb-refresh .gb-tool-help { display:none; } }
