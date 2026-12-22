@@ -91,3 +91,22 @@
  .gb-refresh .gb-blog-item h2 { font-size:19px; }
 }
 @media print { .gb-refresh .gb-faq,.gb-refresh .gb-tool-help { display:none; } }
+
+/* Keep brand colors consistent without changing the global navigation. */
+.gb-refresh .gb-page-banner + br { display:none; }
+.gb-refresh .gb-search-shell a:not(.gb-btn), .gb-refresh .gb-home-guide a, .gb-refresh .gb-related-reading a { color:#95291f; text-decoration:underline; text-underline-offset:2px; }
+.gb-refresh .gb-blog-item h2 a { color:#242738; }
+.gb-refresh .gb-blog-item h2 a:hover { color:#95291f; text-decoration:underline; }
+.gb-refresh .gb-settings-group .gb-field:has(#referenceCountMode) { grid-column:1/-1; }
+.gb-refresh .gb-scripture-settings summary { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.gb-refresh .gb-scripture-settings summary span { margin:0; }
+.gb-refresh .gb-scripture-settings summary .gb-scripture-settings__title { font-size:16px; font-weight:700; color:#242738; }
+.gb-refresh .gb-scripture-settings summary .gb-settings-action { margin-left:auto; }
+.gb-refresh .gb-scripture-settings[open] .gb-settings-action::before { content:"Close settings  −"; }
+@media(max-width:700px) {
+ .gb-refresh #prophet-visualization > div:has(> #prophet-info),
+ .gb-refresh #current-prophet-comparison-visualization > div:has(> #current-prophet-comparison-sidebar) { flex-direction:column; }
+ .gb-refresh #prophet-info, .gb-refresh #current-prophet-comparison-sidebar { width:100% !important; min-height:0 !important; }
+ .gb-refresh #prophet-visualization canvas, .gb-refresh #current-prophet-comparison-visualization canvas { max-width:100%; }
+ .gb-refresh .gb-scripture-settings summary .gb-settings-action { margin-left:0; }
+}
