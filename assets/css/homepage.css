@@ -1,0 +1,83 @@
+/* Homepage only: two distinct "shelves" of resources, with the original logo banner
+   and navigation left to the existing shared styles. */
+.gb-refresh--home .gb-home-content {
+  width:100%; max-width:940px; margin:0 auto; padding:0 0 70px;
+}
+.gb-refresh--home .gb-home-tagline {
+  margin:0 0 36px; color:#515463; text-align:center; font-size:18px;
+}
+.gb-refresh--home .gb-home-section + .gb-home-section {
+  margin-top:72px; padding-top:30px; border-top:1px solid #cecac2;
+}
+.gb-refresh--home .gb-home-section-heading { margin-bottom:18px; }
+.gb-refresh--home .gb-home-section-heading h2 {
+  color:#242738; font-size:29px; line-height:1.2; margin:0 0 8px;
+  letter-spacing:-.02em; font-weight:700;
+}
+.gb-refresh--home .gb-home-section-heading p {
+  color:#515463; font-size:16px; line-height:1.55; margin:0;
+}
+.gb-refresh--home .gb-home-shelf {
+  background:#fff; border:1px solid #cecac2; border-top:4px solid #b4342c;
+  border-radius:4px; box-shadow:0 3px 10px rgba(36,39,56,.045);
+}
+.gb-refresh--home .gb-home-shelf .gb-directory {
+  grid-template-columns:repeat(2,minmax(0,1fr)); border:0; gap:0;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link {
+  display:grid; grid-template-columns:68px minmax(0,1fr) 20px;
+  align-items:start; gap:16px; padding:24px; color:#242738;
+  min-height:142px; border:0; text-decoration:none;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link:nth-child(even) { border-left:1px solid #e5e0d9; }
+.gb-refresh--home .gb-home-study .gb-directory-link:nth-child(n+3) { border-top:1px solid #e5e0d9; }
+.gb-refresh--home .gb-home-shelf .gb-directory-link img {
+  width:68px; height:68px; object-fit:contain; margin:0;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link h3 {
+  font-size:19px; font-weight:700; color:#242738; line-height:1.3; margin:0 0 6px;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link p {
+  margin:0; color:#515463; font-size:15px; line-height:1.55;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link > span {
+  align-self:center; color:#95291f; font-size:22px; line-height:1;
+}
+.gb-refresh--home .gb-home-shelf .gb-directory-link:hover { background:#fbf8f3; }
+.gb-refresh--home .gb-home-shelf .gb-directory-link:focus-visible {
+  outline:3px solid #b4342c; outline-offset:-4px; background:#fbf8f3;
+}
+.gb-refresh--home .gb-home-guide {
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
+  gap:8px 16px; border-top:1px solid #e5e0d9; background:#f4f1eb;
+  padding:16px 24px; margin:0; border-radius:0 0 4px 4px;
+  color:#515463; font-size:15px;
+}
+.gb-refresh--home .gb-home-guide a {
+  color:#95291f; font-weight:700; text-decoration:underline; text-underline-offset:3px;
+}
+.gb-refresh--home .gb-home-extensions .gb-home-shelf {
+  border-top-color:#242738; background:#fcfbf8;
+}
+.gb-refresh--home .gb-home-extensions .gb-directory-link {
+  padding-top:26px; padding-bottom:26px; min-height:170px;
+}
+.gb-refresh--home .gb-directory-link .gb-home-extension-detail {
+  display:inline-block; color:#95291f; font-size:14px; font-weight:600;
+  text-decoration:underline; text-underline-offset:3px; margin-top:12px;
+}
+@media(max-width:700px) {
+  .gb-refresh--home .gb-home-content { padding-bottom:46px; }
+  .gb-refresh--home .gb-home-tagline { margin-bottom:29px; font-size:17px; }
+  .gb-refresh--home .gb-home-section + .gb-home-section { margin-top:52px; padding-top:23px; }
+  .gb-refresh--home .gb-home-section-heading h2 { font-size:25px; }
+  .gb-refresh--home .gb-home-shelf .gb-directory { grid-template-columns:1fr; }
+  .gb-refresh--home .gb-home-shelf .gb-directory-link {
+    grid-template-columns:52px minmax(0,1fr) 16px; padding:18px 16px; gap:12px; min-height:0;
+  }
+  .gb-refresh--home .gb-home-shelf .gb-directory-link img { width:52px; height:52px; }
+  .gb-refresh--home .gb-home-shelf .gb-directory-link:nth-child(even) { border-left:0; }
+  .gb-refresh--home .gb-home-shelf .gb-directory-link + .gb-directory-link { border-top:1px solid #e5e0d9; }
+  .gb-refresh--home .gb-home-shelf .gb-directory-link h3 { font-size:17px; }
+  .gb-refresh--home .gb-home-guide { padding:14px 16px; }
+}
