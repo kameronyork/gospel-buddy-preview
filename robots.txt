@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.mygospelbuddy.com/sitemap.xml
+# Preview pages carry noindex, nofollow.
