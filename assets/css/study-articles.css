@@ -1,0 +1,15 @@
+/* Reading pages: a single, comfortable column using the shared brand palette. */
+.gb-study-article { max-width: 720px; margin: 0 auto; padding: 16px 12px 42px; color: #242738; }
+.gb-study-article nav { font-size: 14px; color: #515463; margin-bottom: 12px; }
+.gb-study-article h1 { color:#242738; font-size:clamp(29px,4.5vw,42px); font-weight:700; line-height:1.16; letter-spacing:-.025em; margin:0 0 16px; }
+.gb-study-article h2 { color:#242738; font-size:clamp(20px,3vw,26px); line-height:1.3; margin:32px 0 10px; font-weight:650; }
+.gb-study-article p,.gb-study-article li { font-size:17px; line-height:1.7; color:#343743; }
+.gb-study-article .gb-study-intro { font-size:19px; color:#515463; }
+.gb-study-article a,.gb-related-reading a { color:#95291f; text-decoration:underline; text-underline-offset:3px; }
+.gb-study-article ul,.gb-study-article ol { padding-left:25px; }
+.gb-study-article li { margin:4px 0; }
+.gb-article-table { width:100%; border-collapse:collapse; font-size:16px; margin:16px 0; }
+.gb-article-table caption { color:#515463; font-size:14px; text-align:left; caption-side:top; padding:7px 0; }
+.gb-article-table th,.gb-article-table td { text-align:left; border-bottom:1px solid #d7d8d6; padding:10px 7px; }
+.gb-article-table th { background:#f8f8f6; }
+.gb-study-back { border-top:1px solid #d7d8d6; padding-top:20px; margin-top:36px; }
