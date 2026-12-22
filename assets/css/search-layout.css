@@ -1,0 +1,31 @@
+/* Search introductions: centered reading width, with contextual help
+   aligned to the left edge of the existing settings controls. */
+body.gb-refresh--search #header h1.title {
+  text-align:center;
+}
+body.gb-refresh--search .gb-search-shell > .gb-search-intro {
+  margin:0 auto 20px;
+  max-width:70ch;
+  text-align:center;
+  font-size:16px;
+  line-height:1.6;
+}
+body.gb-refresh--search .gb-tool-help {
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  gap:0;
+  padding:0;
+  margin:0 0 6px;
+  border:0;
+  min-height:24px;
+}
+body.gb-refresh--search #scriptureForm > .gb-scripture-settings {
+  margin-top:0;
+}
+@media(max-width:700px) {
+  body.gb-refresh--search .gb-search-shell > .gb-search-intro {
+    margin-bottom:16px;
+    font-size:15px;
+  }
+}
